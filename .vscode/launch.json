@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug my_project",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\my_project\\build\\x64\\Release\\my_project.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\my_project\\build\\x64\\Release",
+      "environment": [],
+      "console": "internalConsole",
+      "preLaunchTask": "build my_project"
+    }
+  ]
+}

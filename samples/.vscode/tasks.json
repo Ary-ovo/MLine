@@ -1,0 +1,119 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MSBuild: build Debug auto",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\msbuild-auto.ps1",
+        "-Target",
+        "Build",
+        "-Configuration",
+        "Debug",
+        "-Platform",
+        "auto"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "MSBuild: rebuild Debug auto",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\msbuild-auto.ps1",
+        "-Target",
+        "Rebuild",
+        "-Configuration",
+        "Debug",
+        "-Platform",
+        "auto"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "MSBuild: build Release auto",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\msbuild-auto.ps1",
+        "-Target",
+        "Build",
+        "-Configuration",
+        "Release",
+        "-Platform",
+        "auto"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "MSBuild: clean Debug auto",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\msbuild-auto.ps1",
+        "-Target",
+        "Clean",
+        "-Configuration",
+        "Debug",
+        "-Platform",
+        "auto"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "MSBuild: list built executables",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\list-built-exes.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Run: samp_cpp hardware sample",
+      "type": "process",
+      "command": "${workspaceFolder}\\build\\x64\\Debug\\samp_cpp.exe",
+      "dependsOn": "MSBuild: build Debug auto",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run: C# console sample",
+      "type": "process",
+      "command": "${workspaceFolder}\\cs\\bin\\Debug\\smap_cs.exe",
+      "dependsOn": "MSBuild: build Debug auto",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run: C# UI sample",
+      "type": "process",
+      "command": "${workspaceFolder}\\cs_ui\\bin\\Debug\\FormsApp1.exe",
+      "dependsOn": "MSBuild: build Debug auto",
+      "problemMatcher": []
+    }
+  ]
+}

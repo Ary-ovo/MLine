@@ -1,0 +1,8 @@
+F:\Program Files\MLines\samples\cs\bin\Debug\smap_cs.exe
+F:\Program Files\MLines\samples\cs\bin\Debug\smap_cs.pdb
+F:\Program Files\MLines\samples\cs\bin\Debug\lsn_gv_camera_net.dll
+F:\Program Files\MLines\samples\cs\obj\Debug\samp_cs.csproj.AssemblyReference.cache
+F:\Program Files\MLines\samples\cs\obj\Debug\samp_cs.csproj.CoreCompileInputs.cache
+F:\Program Files\MLines\samples\cs\obj\Debug\samp_cs.csproj.Up2Date
+F:\Program Files\MLines\samples\cs\obj\Debug\smap_cs.exe
+F:\Program Files\MLines\samples\cs\obj\Debug\smap_cs.pdb

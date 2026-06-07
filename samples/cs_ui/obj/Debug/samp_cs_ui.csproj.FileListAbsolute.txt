@@ -1,0 +1,11 @@
+F:\Program Files\MLines\samples\cs_ui\bin\Debug\FormsApp1.exe
+F:\Program Files\MLines\samples\cs_ui\bin\Debug\FormsApp1.pdb
+F:\Program Files\MLines\samples\cs_ui\bin\Debug\lsn_gv_camera_net.dll
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\samp_cs_ui.csproj.AssemblyReference.cache
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\FormsApp1.Form1.resources
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\FormsApp1.Properties.Resources.resources
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\samp_cs_ui.csproj.GenerateResource.cache
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\samp_cs_ui.csproj.CoreCompileInputs.cache
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\samp_cs_ui.csproj.Up2Date
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\FormsApp1.exe
+F:\Program Files\MLines\samples\cs_ui\obj\Debug\FormsApp1.pdb

@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build my_project",
+      "type": "process",
+      "command": "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe",
+      "args": [
+        "${workspaceFolder}\\my_project\\my_project.sln",
+        "/p:Configuration=Release",
+        "/p:Platform=x64",
+        "/m"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build and run my_project",
+      "type": "process",
+      "command": "C:\\WINDOWS\\System32\\cmd.exe",
+      "args": [
+        "/c",
+        "start",
+        "",
+        "/D",
+        "${workspaceFolder}\\my_project\\build\\x64\\Release",
+        "${workspaceFolder}\\my_project\\build\\x64\\Release\\my_project.exe"
+      ],
+      "dependsOn": "build my_project",
+      "dependsOrder": "sequence",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
